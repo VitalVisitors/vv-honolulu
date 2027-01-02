@@ -1,0 +1,172 @@
+{
+ "date": "2027-01-02",
+ "updated": "2027-01-02T00:07:04",
+ "species": [],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "outside": {
+  "since": "2026-12-30",
+  "hours": {
+   "16": [
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 2,
+     "count": 2
+    },
+    {
+     "name": "Rose-ringed Parakeet",
+     "slug": "rose-ringed-parakeet",
+     "days": 1,
+     "count": 1
+    }
+   ],
+   "17": [
+    {
+     "name": "Rose-ringed Parakeet",
+     "slug": "rose-ringed-parakeet",
+     "days": 2,
+     "count": 6
+    },
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 1,
+     "count": 13
+    }
+   ],
+   "7": [
+    {
+     "name": "Rose-ringed Parakeet",
+     "slug": "rose-ringed-parakeet",
+     "days": 2,
+     "count": 2
+    },
+    {
+     "name": "Spilopelia chinensis",
+     "slug": "spilopelia-chinensis",
+     "days": 1,
+     "count": 3
+    },
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 1,
+     "count": 2
+    }
+   ],
+   "8": [
+    {
+     "name": "Rose-ringed Parakeet",
+     "slug": "rose-ringed-parakeet",
+     "days": 2,
+     "count": 2
+    },
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 1,
+     "count": 1
+    }
+   ],
+   "12": [
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 2,
+     "count": 4
+    },
+    {
+     "name": "Rose-ringed Parakeet",
+     "slug": "rose-ringed-parakeet",
+     "days": 1,
+     "count": 1
+    }
+   ],
+   "15": [
+    {
+     "name": "Rose-ringed Parakeet",
+     "slug": "rose-ringed-parakeet",
+     "days": 1,
+     "count": 1
+    },
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 1,
+     "count": 1
+    }
+   ],
+   "9": [
+    {
+     "name": "Spilopelia chinensis",
+     "slug": "spilopelia-chinensis",
+     "days": 1,
+     "count": 5
+    }
+   ],
+   "11": [
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 2,
+     "count": 10
+    },
+    {
+     "name": "Spilopelia chinensis",
+     "slug": "spilopelia-chinensis",
+     "days": 1,
+     "count": 3
+    }
+   ],
+   "10": [
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 1,
+     "count": 2
+    }
+   ],
+   "13": [
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 1,
+     "count": 1
+    }
+   ],
+   "14": [
+    {
+     "name": "Zebra Dove",
+     "slug": "zebra-dove",
+     "days": 1,
+     "count": 2
+    }
+   ]
+  }
+ }
+}
